@@ -1,3 +1,9 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/keyword-generator>
+
 Keyword Generator
 =================
 
